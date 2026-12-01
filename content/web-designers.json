@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-13",
+  "updated": "2026-12-01",
   "slug": "web-designers",
   "short": "Web designers",
   "title": "Find a Web Designer for Your Business | Free Quotes",
@@ -53,6 +53,10 @@
     {
       "h2": "What affects the cost?",
       "html": "<p>Every business and project is different, so prices vary. The main factors are:</p><ul><li>Number of pages and features</li><li>Template-based vs. fully custom design</li><li>E-commerce and integrations</li><li>Copywriting, photography and SEO</li></ul><p>The simplest way to understand the cost for your situation is to compare a few quotes side by side.</p>"
+    },
+    {
+      "h2": "Legal basics your website needs in the UK",
+      "html": "<p>A good designer should build these in from the start, and you should ask about them before you sign:</p><ul><li><strong>Company details.</strong> GOV.UK says a limited company must show its registered number, its registered office address, the part of the UK where it is registered and its full name (including 'Limited' or 'Ltd') on its business letters, order forms and websites. A footer is the usual place.</li><li><strong>Cookie consent.</strong> The ICO says cookies fall under the Privacy and Electronic Communications Regulations (PECR). You must give clear and comprehensive information about the cookies you use, and offer a way to agree before setting any that are not strictly necessary. The ICO notes that its guidance is under review following the Data (Use and Access) Act, so check it for changes.</li><li><strong>A privacy notice</strong> explaining what personal data your forms and analytics collect.</li></ul><p>This is general information, not legal advice. If your website takes payments or collects sensitive data, take professional advice, for example from the <a href=\"/business-lawyers/\">business lawyers</a> on this site.</p>"
     }
   ],
   "faqs": [
@@ -67,6 +71,18 @@
     {
       "q": "Will my website be mobile friendly?",
       "a": "It should be. Any professional web designer today builds responsive sites — confirm it when comparing quotes."
+    },
+    {
+      "q": "What must a limited company show on its website?",
+      "a": "GOV.UK says a limited company must show its registered number, registered office address, the part of the UK where it is registered and its full name including 'Limited' or 'Ltd'."
+    },
+    {
+      "q": "Do I need a cookie banner on my business website?",
+      "a": "The ICO says that for any cookie that is not strictly necessary you must offer a suitable way to agree before it is set, and give clear information about the cookies you use. Ask your designer to set this up properly."
+    },
+    {
+      "q": "Who owns my website once it is built?",
+      "a": "It depends on your contract. Before you pay, ask in writing who owns the design, text, images and code, and who holds the domain name and hosting logins, so you can move to another supplier later."
     }
   ],
   "faqTitle": "Web Designers: frequently asked questions",
