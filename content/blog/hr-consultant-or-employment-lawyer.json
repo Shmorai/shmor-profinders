@@ -1,0 +1,88 @@
+{
+  "updated": "2026-12-03",
+  "date": "2026-12-03",
+  "type": "post",
+  "slug": "blog/hr-consultant-or-employment-lawyer",
+  "title": "HR Consultant or Employment Lawyer: Which Do You Need?",
+  "description": "HR consultant or employment lawyer? How the two differ, when each helps, what Acas offers free and why UK tribunal time limits are now six months.",
+  "h1": "HR consultant or employment lawyer: which does your business need?",
+  "eyebrow": "HR & employment · UK",
+  "intro": "When a staffing problem lands on your desk, it is easy to ring the wrong professional. An HR consultant helps you run people processes well; an employment lawyer advises on your legal position. Often you need one first and the other only if things escalate. This guide explains the difference, the free help from Acas, and a recent change that affects how long employees have to bring a claim.",
+  "cardText": "HR consultant or employment lawyer? When each fits, what Acas offers for free, and the new six-month tribunal limit.",
+  "keywords": [
+    "hr consultant or employment lawyer",
+    "do i need an hr consultant",
+    "do i need an employment lawyer",
+    "hr consultant vs employment solicitor",
+    "acas helpline for employers",
+    "employment tribunal time limit 6 months",
+    "acas early conciliation employer",
+    "small business hr help uk",
+    "when to hire an employment lawyer",
+    "hr support small business"
+  ],
+  "sections": [
+    {
+      "h2": "What does an HR consultant do?",
+      "html": "<p>An HR consultant helps you set up and run the day-to-day side of employing people: contracts and handbooks, recruitment and onboarding, absence and performance processes, grievance and disciplinary procedures, and keeping policies in line with good practice. They are typically the right call when you want to <strong>prevent</strong> problems or handle a case fairly and consistently from the start. Browse <a href=\"/hr-consultants/\">HR consultants</a> on ProFinders to see what they cover.</p><p>Not every HR consultant is a lawyer, so ask whether they can give legal advice or whether they will refer you on for that.</p>"
+    },
+    {
+      "h2": "What does an employment lawyer do?",
+      "html": "<p>An employment lawyer gives <strong>legal advice</strong>: what your rights and risks are, whether a dismissal or redundancy plan could be challenged, how to draft or negotiate a settlement agreement, and how to respond if a claim is made. The Solicitors Regulation Authority publishes guidance on instructing a solicitor, including how to choose one and understand costs. See our page on <a href=\"/employment-lawyers/\">employment lawyers</a> for the questions to ask.</p><p>As a rule, bring in a lawyer when the stakes are high, the facts are disputed, or you have received a formal letter or claim.</p>"
+    },
+    {
+      "h2": "Where Acas fits in: free help first",
+      "html": "<p>Acas, the Advisory, Conciliation and Arbitration Service, publishes employment advice and runs a helpline for questions on rights and good practice. It is independent, and it cannot take sides or give legal advice. Acas also runs <strong>early conciliation</strong>, a legal process in which a conciliator tries to help the employee and employer reach an agreement before a tribunal claim. Acas says this is voluntary, and that its service is currently very busy, and its contact page says conciliation can take around nine weeks to start (as of December 2026).</p><p>Acas says people should normally try to solve things informally, then use a formal grievance or appeal, before notifying it. That is where a good HR process pays for itself.</p>"
+    },
+    {
+      "h2": "Tribunal time limits are now six months",
+      "html": "<p>GOV.UK says that for problems that happened on or after <strong>1 October 2026</strong>, the usual time to make an employment tribunal claim is <strong>six months</strong>; for earlier problems it is three months. Acas states the limit as six months minus one day for most claims, with a different rule for breach of contract claims in Scotland. Acas also says a grievance, disciplinary or appeal process does <strong>not</strong> change the time limit, and that notifying Acas within the limit pauses the clock until early conciliation ends.</p><p>For employers the practical effect is that a dispute can stay open for longer, so keep notes, letters and decisions on file. Our post on the <a href=\"/blog/employment-rights-act-2025-key-dates/\">Employment Rights Act 2025 key dates</a> tracks other changes.</p>"
+    },
+    {
+      "h2": "A simple way to decide",
+      "html": "<ul><li><strong>Writing policies, contracts or handbooks, or running a fair process:</strong> start with an HR consultant.</li><li><strong>Unsure what the law requires or what the risk is:</strong> ask Acas for general guidance, then consider a lawyer.</li><li><strong>Formal claim, letter before action, settlement or complex dismissal:</strong> get an employment lawyer.</li><li><strong>Both:</strong> many businesses use an HR adviser for the process and a lawyer for sign-off on higher-risk steps.</li></ul><p>Ask any adviser what is included in their fee, who will do the work, and whether they are regulated. ProFinders is an introduction service: we do not employ or vet professionals, and this article is general information, not legal advice. See <a href=\"/how-it-works/\">how it works</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an HR consultant give legal advice?",
+      "a": "Not necessarily. Some HR consultants are also qualified lawyers, but many are not. Ask whether they are regulated to give legal advice, and bring in an employment lawyer for legal risk, settlement agreements or claims."
+    },
+    {
+      "q": "How long does someone have to make an employment tribunal claim?",
+      "a": "GOV.UK says six months for problems on or after 1 October 2026 and three months for earlier ones. Acas gives the limit as six months minus one day for most claims. Check Acas for your exact deadline."
+    },
+    {
+      "q": "Is Acas free for employers?",
+      "a": "Acas advice and its helpline are free to use, and it also offers early conciliation. It cannot give legal advice, represent you or take your side, so you may still need an HR consultant or lawyer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: Make a claim to an employment tribunal",
+      "url": "https://www.gov.uk/employment-tribunals"
+    },
+    {
+      "title": "Acas: Employment tribunal time limits",
+      "url": "https://www.acas.org.uk/employment-tribunal-time-limits"
+    },
+    {
+      "title": "Acas: What early conciliation is",
+      "url": "https://www.acas.org.uk/early-conciliation"
+    },
+    {
+      "title": "Acas: Contact us",
+      "url": "https://www.acas.org.uk/contact"
+    },
+    {
+      "title": "SRA: Instructing a solicitor",
+      "url": "https://www.sra.org.uk/consumers/using-solicitor/"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1758520144437-f068ecaf0d83",
+    "alt": "HR consultant meeting a candidate at an office desk",
+    "credit": "Vitaly Gariev",
+    "creditUrl": "https://unsplash.com/@silverkblack"
+  }
+}
