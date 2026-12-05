@@ -1,0 +1,88 @@
+{
+  "updated": "2026-12-05",
+  "date": "2026-12-05",
+  "type": "post",
+  "slug": "blog/disciplinary-procedure-step-by-step-uk-employers",
+  "title": "Disciplinary Procedure Steps for UK Employers",
+  "description": "How to run a fair disciplinary procedure : investigation, notice, the meeting, right to be accompanied, decision and appeal, per the Acas Code.",
+  "h1": "Disciplinary procedure step by step: what UK employers should do",
+  "eyebrow": "HR basics · UK employers",
+  "intro": "Handling a disciplinary badly is one of the quickest ways for a small business to land in an employment tribunal. The Acas Code of Practice sets out the fair process tribunals expect: investigate, write to the employee, hold a meeting, decide, and allow an appeal. This guide walks through each step in plain English, based on the Code itself.",
+  "cardText": "Investigate, write, hold a meeting, decide, allow an appeal: the Acas Code steps for a fair disciplinary process.",
+  "keywords": [
+    "disciplinary procedure uk",
+    "acas disciplinary procedure steps",
+    "how to run a disciplinary hearing",
+    "disciplinary meeting right to be accompanied",
+    "acas code of practice disciplinary",
+    "disciplinary letter employer",
+    "written warning process uk",
+    "gross misconduct dismissal process",
+    "disciplinary appeal process",
+    "small business disciplinary policy"
+  ],
+  "sections": [
+    {
+      "h2": "What the Acas Code says about disciplinary procedures",
+      "html": "<p>The <strong>Acas Code of Practice on disciplinary and grievance procedures</strong> sets the minimum an employer should follow. It is not law in itself, but employment tribunals take it into account, and the Code's foreword says tribunals can adjust awards by up to 25 per cent where it is unreasonably not followed (up for an employee's award if the employer ignored it, down if the employee did). It mainly applies to employees. Small businesses are not exempt, so a clear, documented process matters at any size.</p><p>If you are weighing up who should help, our guide to <a href=\"/blog/hr-consultant-or-employment-lawyer/\">HR consultant or employment lawyer</a> explains the difference.</p>"
+    },
+    {
+      "h2": "Step 1: Investigate without unreasonable delay",
+      "html": "<p>The Code says employers should carry out necessary investigations <strong>without unreasonable delay</strong>. An investigatory meeting should not by itself lead to disciplinary action. Gather the facts, collect any witness statements and keep records. If suspension is needed while you investigate, the Code says it should be brief, kept under review and not treated as a sanction.</p>"
+    },
+    {
+      "h2": "Step 2: Tell the employee in writing",
+      "html": "<p>If there is a case to answer, tell the employee in writing. The notice should give enough information about the alleged misconduct or poor performance and its possible consequences, normally with copies of written evidence such as witness statements. It should also set the time and place of the meeting and mention the <strong>right to be accompanied</strong>. Give the employee reasonable time to prepare.</p>"
+    },
+    {
+      "h2": "Step 3: Hold the disciplinary meeting",
+      "html": "<p>Hold the meeting without unreasonable delay. Explain the complaint and the evidence, and let the employee set out their case and answer the allegations. Where the meeting could lead to a formal warning or other action, the worker has a statutory right to be accompanied by a fellow worker, a trade union representative or a trade union official. If the chosen companion cannot attend, you must postpone to a reasonable time the worker proposes, within five working days. The companion can speak and confer with the worker but cannot answer questions on their behalf.</p>"
+    },
+    {
+      "h2": "Step 4: Decide, confirm in writing and allow an appeal",
+      "html": "<p>After the meeting, decide whether action is justified and confirm it in writing. The Code describes a written warning for confirmed misconduct, with a final written warning for a further lapse; a serious first offence may justify a final warning straight away. A warning should state the problem, the improvement required, the timescale and how long it lasts. A decision to dismiss should be taken only by a manager with authority to do so. Gross misconduct may justify dismissal without notice, but a fair process must still be followed.</p><p>The employee should be told of their right to appeal. An appeal should be heard impartially, ideally by a manager not involved before, with the outcome given in writing. If an employee later makes a claim, see the Acas tribunal time limits guidance listed in our sources.</p>"
+    },
+    {
+      "h2": "When to get HR or legal help",
+      "html": "<p>Consider outside help before you issue a written warning or consider dismissal, if the issue involves discrimination, whistleblowing, or a long-serving employee, or when you are changing employment law rules (see the <a href=\"/blog/employment-rights-act-2025-key-dates/\">Employment Rights Act 2025 key dates</a>). An <a href=\"/hr-consultants/\">HR consultant</a> can help run the process; an <a href=\"/employment-lawyers/\">employment lawyer</a> advises on legal risk. This post is general information, not legal advice.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the Acas Code legally binding?",
+      "a": "The Code is not law in itself, but tribunals take it into account and can adjust awards by up to 25 per cent where it is unreasonably not followed."
+    },
+    {
+      "q": "Can an employee bring someone to a disciplinary meeting?",
+      "a": "Yes, where the meeting could lead to a formal warning or other disciplinary action. They can bring a fellow worker, a trade union representative or a trade union official."
+    },
+    {
+      "q": "Can I dismiss someone for gross misconduct without notice?",
+      "a": "The Code says gross misconduct may justify dismissal without notice, but you must still follow a fair process, including investigation, a meeting and the chance to appeal."
+    },
+    {
+      "q": "Who should hear a disciplinary appeal?",
+      "a": "The Code says an appeal should be impartial, ideally heard by a manager who has not previously been involved in the case."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Acas: Code of Practice on disciplinary and grievance procedures",
+      "url": "https://www.acas.org.uk/acas-code-of-practice-on-disciplinary-and-grievance-procedures/html"
+    },
+    {
+      "title": "GOV.UK: Dismissal, your rights",
+      "url": "https://www.gov.uk/dismissal/disciplinary-procedures"
+    },
+    {
+      "title": "Acas: Employment tribunal time limits",
+      "url": "https://www.acas.org.uk/employment-tribunal-time-limits"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1758520144437-f068ecaf0d83",
+    "alt": "HR consultant meeting a candidate at an office desk",
+    "credit": "Vitaly Gariev",
+    "creditUrl": "https://unsplash.com/@silverkblack"
+  }
+}
