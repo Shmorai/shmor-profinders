@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-13",
+  "updated": "2026-12-08",
   "slug": "bookkeepers",
   "short": "Bookkeepers",
   "title": "Find a Bookkeeper for Your Small Business | Free Quotes",
@@ -53,6 +53,10 @@
     {
       "h2": "What affects the cost?",
       "html": "<p>Every business and project is different, so prices vary. The main factors are:</p><ul><li>Volume of transactions each month</li><li>Frequency (weekly, monthly, quarterly)</li><li>Additional services such as payroll or VAT</li><li>Whether there is a backlog to catch up on</li></ul><p>The simplest way to understand the cost for your situation is to compare a few quotes side by side.</p>"
+    },
+    {
+      "h2": "Bookkeeper or accountant: which do you need?",
+      "html": "<p>The two roles overlap, and many small businesses use both. As a rough guide, a bookkeeper keeps the day-to-day records up to date: recording sales and expenses, reconciling bank accounts, chasing invoices and often running payroll. An accountant usually steps in for the bigger picture: year-end accounts, tax returns and planning, and advice on structure. If you only need your records kept tidy, start with a bookkeeper; if you need tax advice or filed accounts, an <a href=\"/accountants/\">accountant</a> is the place to start.</p><p>Timing helps you decide. If a pay rise is coming, as with the <a href=\"/blog/national-minimum-wage-rates-april-2027-employers/\">minimum wage rise in April 2027</a>, ask your bookkeeper to update payroll and the budget well before the change.</p>"
     }
   ],
   "faqs": [
@@ -67,6 +71,10 @@
     {
       "q": "Can a bookkeeper file my tax return?",
       "a": "Some can, but year-end accounts and tax returns are usually prepared by an accountant. Your bookkeeper’s records make that job faster and cheaper."
+    },
+    {
+      "q": "What is the difference between a bookkeeper and an accountant?",
+      "a": "A bookkeeper typically records and organises your day-to-day transactions. An accountant usually prepares year-end accounts, handles tax and gives financial advice. Their roles overlap, so check what each person you are considering actually offers."
     }
   ],
   "faqTitle": "Bookkeepers: frequently asked questions",
@@ -75,7 +83,7 @@
     "business-consultants",
     "it-support",
     "how-it-works",
-    "blog/self-assessment-deadline-31-january-2027"
+    "blog/national-minimum-wage-rates-april-2027-employers"
   ],
   "relatedTitle": "Related services",
   "ctaTitle": "What else does your business need help with?"
