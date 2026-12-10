@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-13",
+  "updated": "2026-12-10",
   "slug": "how-it-works",
   "nav": "How it works",
   "navOrder": 6,
@@ -46,6 +46,10 @@
     {
       "h2": "Tips for choosing a professional",
       "html": "<ul><li>Check qualifications and, for lawyers and accountants, licensing or regulatory status.</li><li>Read independent reviews and ask for references.</li><li>Get the scope and price agreed in writing.</li><li>Compare at least two or three quotes.</li></ul>"
+    },
+    {
+      "h2": "Questions to ask before you hire anyone",
+      "html": "<p>Whatever the service, ask for the professional's regulator or professional body and check it on that body's own register, ask what the fee covers and whether it is fixed or hourly, and ask for the scope of work in writing. For employment questions, <a href=\"/blog/hr-consultant-or-employment-lawyer/\">HR consultant or employment lawyer</a> explains which to approach first, and if you are taking on staff, our <a href=\"/blog/hiring-first-employee-uk-checklist/\">first-employee checklist</a> shows which jobs an accountant or HR consultant can take off your hands.</p>"
     }
   ],
   "related": [
@@ -54,5 +58,19 @@
     "accountants"
   ],
   "relatedTitle": "Get started",
-  "ctaTitle": "What does your business need help with?"
+  "ctaTitle": "What does your business need help with?",
+  "faqs": [
+    {
+      "q": "Does ProFinders vet or recommend the professionals?",
+      "a": "No. ProFinders is an introduction service. It does not employ, vet or guarantee any professional, so check registrations, insurance and references yourself."
+    },
+    {
+      "q": "Is it free to request quotes?",
+      "a": "Requesting quotes through ProFinders is free and carries no obligation. You decide whether to go ahead with any professional."
+    },
+    {
+      "q": "Is the information on ProFinders legal or tax advice?",
+      "a": "No. It is general guidance only. For advice on your own situation, speak to a regulated accountant, solicitor or other qualified professional."
+    }
+  ]
 }
